@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Dynamic Image Gallery</h1>
+
+    <input type="text" id="search" placeholder="Search Images...">
+
+    <div class="buttons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('tech')">Tech</button>
+        <button onclick="filterImages('architecture')">Architecture</button>
+    </div>
+
+    <div class="gallery">
+
+        <div class="image nature">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Nature">
+        </div>
+
+        <div class="image nature">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Nature">
+        </div>
+
+        <div class="image tech">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Tech">
+        </div>
+
+        <div class="image tech">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Tech">
+        </div>
+
+        <div class="image architecture">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600" alt="Architecture">
+        </div>
+
+        <div class="image architecture">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Architecture">
+        </div>
+        
+        <div class="image nature">
+    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600" alt="Nature">
+</div>
+
+<div class="image nature">
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Nature">
+</div>
+
+<div class="image tech">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Tech">
+</div>
+
+<div class="image tech">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="Tech">
+</div>
+
+    </div>
+
+    <div id="lightbox">
+        <span id="close">&times;</span>
+        <img id="lightbox-img" alt="Preview">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
